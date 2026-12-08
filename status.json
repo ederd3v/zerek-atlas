@@ -1,65 +1,65 @@
 {
-  "checkedAt": "2026-12-08T12:23:27.030Z",
+  "checkedAt": "2026-12-08T14:38:25.158Z",
   "sites": {
     "studio-remo": {
       "ok": true,
       "code": 200,
-      "ms": 121
+      "ms": 420
     },
     "arena-mvc": {
       "ok": true,
       "code": 200,
-      "ms": 92
+      "ms": 138
     },
     "arena-dunas": {
       "ok": true,
       "code": 200,
-      "ms": 96
+      "ms": 333
     },
     "maruim": {
       "ok": true,
       "code": 200,
-      "ms": 395
+      "ms": 3437
     },
     "zerek-quadras": {
       "ok": true,
       "code": 200,
-      "ms": 102
+      "ms": 219
     },
     "perfumes": {
       "ok": true,
       "code": 200,
-      "ms": 128
+      "ms": 339
     },
     "roofing-demo": {
       "ok": true,
       "code": 200,
-      "ms": 968
+      "ms": 1992
     },
     "bluebonnet": {
       "ok": true,
       "code": 200,
-      "ms": 902
+      "ms": 2252
     },
     "zerek-ai": {
       "ok": true,
       "code": 200,
-      "ms": 120
+      "ms": 460
     },
     "cosas": {
       "ok": true,
       "code": 200,
-      "ms": 259
+      "ms": 510
     },
     "mundocosmico": {
       "ok": true,
       "code": 200,
-      "ms": 236
+      "ms": 521
     },
     "zerek-office": {
       "ok": true,
       "code": 200,
-      "ms": 57
+      "ms": 633
     }
   }
 }
