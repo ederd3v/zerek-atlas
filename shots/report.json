@@ -1,0 +1,69 @@
+{
+  "at": "2026-12-08T03:38:09.213Z",
+  "report": {
+    "quadras-template": {
+      "ok": false,
+      "error": "page.goto: Timeout 45000ms exceeded."
+    },
+    "studio-remo": {
+      "ok": true,
+      "status": 200,
+      "title": "Studio Remo Game · Ranking"
+    },
+    "studio-remo-tv": {
+      "ok": true,
+      "status": 200,
+      "title": "Studio Remo Game · TV"
+    },
+    "arena-mvc": {
+      "ok": true,
+      "status": 200,
+      "title": "Arena MVC"
+    },
+    "arena-dunas": {
+      "ok": true,
+      "status": 200,
+      "title": "Arena Dunas"
+    },
+    "zerek-quadras": {
+      "ok": true,
+      "status": 200,
+      "title": "Zerek Quadras"
+    },
+    "perfumes": {
+      "ok": true,
+      "status": 200,
+      "title": "Zerek Perfumes"
+    },
+    "maruim": {
+      "ok": true,
+      "status": 200,
+      "title": "Bebidas Maruim — Licores, Kombuchas e Ice artesanais"
+    },
+    "maruim-crm": {
+      "ok": true,
+      "status": 200,
+      "title": "Bebidas Maruim — Licores, Kombuchas e Ice artesanais"
+    },
+    "zerek-ai": {
+      "ok": true,
+      "status": 200,
+      "title": "Zerek.ai — Automação e soluções digitais com IA pra PMEs"
+    },
+    "roofing-demo": {
+      "ok": true,
+      "status": 200,
+      "title": "Summit Ridge Roofing & Exteriors — Fort Worth Roofers"
+    },
+    "cosas": {
+      "ok": true,
+      "status": 200,
+      "title": "Cosas-simples - YouTube"
+    },
+    "mundocosmico": {
+      "ok": true,
+      "status": 200,
+      "title": "MundoCosmico - YouTube"
+    }
+  }
+}
